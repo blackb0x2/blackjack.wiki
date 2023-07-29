@@ -1,4 +1,4 @@
-Welcome to the blackjack wiki!
+# VERSION 1.0
 ![Screenshot (467)](https://github.com/blackb0x2/blackjack/assets/86166683/6d0200a8-3017-4dd4-834c-1baa7fd5e8a4)
 ![Screenshot (468)](https://github.com/blackb0x2/blackjack/assets/86166683/22228356-7f09-41a9-8253-28a33f6f151a)
 ![Screenshot (469)](https://github.com/blackb0x2/blackjack/assets/86166683/c0d3e728-ef89-450f-b490-7395ac8698ea)
@@ -15,3 +15,19 @@ Welcome to the blackjack wiki!
 ![Screenshot (480)](https://github.com/blackb0x2/blackjack/assets/86166683/abfe8ced-b2cc-472e-84d6-5e85b0eda3b4)
 ![Screenshot (481)](https://github.com/blackb0x2/blackjack/assets/86166683/20e71d4e-df3c-422a-b146-97ea49471a88)
 ![Screenshot (482)](https://github.com/blackb0x2/blackjack/assets/86166683/2282e37d-422b-42dc-a79d-c69fff09ec8c)
+# VERSION 1.1
+![Screenshot (505)](https://github.com/blackb0x2/blackjack/assets/86166683/d3cdbe2a-3894-4ebc-88e4-2a87a0c1e5e0)
+![Screenshot (506)](https://github.com/blackb0x2/blackjack/assets/86166683/fcd334ad-06fd-44f1-8ddc-7cbdfd1d9080)
+![Screenshot (507)](https://github.com/blackb0x2/blackjack/assets/86166683/bb12101a-7f39-4b43-96fd-fc0383101878)
+![Screenshot (508)](https://github.com/blackb0x2/blackjack/assets/86166683/a0f8e006-1ab1-418a-b53b-20826d6d20d3)
+![Screenshot (509)](https://github.com/blackb0x2/blackjack/assets/86166683/a3b439cf-b568-4c1c-bf41-735323b0545c)
+![Screenshot (510)](https://github.com/blackb0x2/blackjack/assets/86166683/db43c757-6e5c-4fdb-a487-e15c29ebae6c)
+![Screenshot (511)](https://github.com/blackb0x2/blackjack/assets/86166683/7f78923b-f594-45e3-ac46-b61d3893ed8c)
+![Screenshot (512)](https://github.com/blackb0x2/blackjack/assets/86166683/e907e9c0-76fb-48a0-8b50-36757222fa59)
+![Screenshot (513)](https://github.com/blackb0x2/blackjack/assets/86166683/2c426ac3-76cc-4ea7-b889-9e0aac3b3cf9)
+![Screenshot (514)](https://github.com/blackb0x2/blackjack/assets/86166683/f448cbff-74f3-42f8-a257-428e8c61ba35)
+![Screenshot (515)](https://github.com/blackb0x2/blackjack/assets/86166683/e70233a7-4d6a-4b32-89ab-e524d894e74e)
+![Screenshot (516)](https://github.com/blackb0x2/blackjack/assets/86166683/c9096ba7-fb37-4dca-8077-20da12f0e088)
+![Screenshot (517)](https://github.com/blackb0x2/blackjack/assets/86166683/a1444deb-65be-4bd9-b2a0-c10fccf04f1f)
+![Screenshot (518)](https://github.com/blackb0x2/blackjack/assets/86166683/fda0f6f4-5ef3-4105-b116-102b5484c7b3)
+![Screenshot (519)](https://github.com/blackb0x2/blackjack/assets/86166683/1de94bbb-8ee6-4fae-813a-afcc24cd61ec)
