@@ -31,3 +31,11 @@
 ![Screenshot (517)](https://github.com/blackb0x2/blackjack/assets/86166683/a1444deb-65be-4bd9-b2a0-c10fccf04f1f)
 ![Screenshot (518)](https://github.com/blackb0x2/blackjack/assets/86166683/fda0f6f4-5ef3-4105-b116-102b5484c7b3)
 ![Screenshot (519)](https://github.com/blackb0x2/blackjack/assets/86166683/1de94bbb-8ee6-4fae-813a-afcc24cd61ec)
+# VERSION 1.2
+![Screenshot (536)](https://github.com/blackb0x2/blackjack/assets/86166683/3cfcf200-62e9-4f91-8502-ef2545144123)
+![Screenshot (537)](https://github.com/blackb0x2/blackjack/assets/86166683/68883e3b-fe74-430e-8227-9979130b8947)
+![Screenshot (538)](https://github.com/blackb0x2/blackjack/assets/86166683/4bc42042-2f08-4d11-9008-a2582d8e5ce9)
+![Screenshot (539)](https://github.com/blackb0x2/blackjack/assets/86166683/9b00209d-6a87-4150-8c56-6c7796292c6e)
+![Screenshot (540)](https://github.com/blackb0x2/blackjack/assets/86166683/8d422de2-655d-491d-b5a8-616a92301844)
+
+
